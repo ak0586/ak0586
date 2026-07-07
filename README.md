@@ -1,41 +1,127 @@
-## Hi there 👋
+# Hi there, I'm Ankit 👋
 
-### 👋 Hi, I’m Ankit  
-🌐 **Portfolio**: https://ak0586.github.io/Portfolio/
+### Flutter-Focused Full-Stack Software Developer
 
-I’m a **Flutter-focused full-stack software developer** who builds **high-performance, real-time mobile applications** backed by scalable APIs. My core strength lies in crafting **clean, responsive Flutter UIs** and integrating them seamlessly with robust backends using **NestJS** and **FastAPI**.
+I'm a software developer passionate about building **high-performance, scalable mobile applications** using **Flutter**. I enjoy creating clean, responsive user interfaces and integrating them with robust backend services built using **FastAPI** and **NestJS**.
 
-I’ve designed and shipped multiple **production-ready Flutter apps**, with a strong focus on **state management, API integration, real-time updates, performance optimization**, and **user-centric UI/UX**. My favourite project, **BhuMitra**, is a Flutter-based land area measurement app that replaces days of manual field work with fast, accurate, on-device calculations.
-
-Alongside mobile development, I have experience in **mathematical information retrieval** and **intelligent LaTeX processing**, where I’ve built **symbol-aware parsers**, **custom embedding techniques**, and **clustering algorithms**. This research background strengthens my ability to handle **complex data models, algorithms, and system design**, which directly benefits large-scale Flutter applications.
-
-On the backend, I work with **NestJS** and **FastAPI** to build clean, scalable APIs. I’ve implemented features like **Server-Sent Events (SSE)** to stream real-time progress updates (e.g., live download tracking) and have built a **Flutter Weather Forecast app** using the OpenWeatherMap API that displays real-time **temperature, humidity, wind speed, and pressure** for any city or village.
-
-I enjoy writing **pragmatic, maintainable code** and turning complex requirements into elegant Flutter experiences—whether it’s a research-driven tool or a production-ready mobile app.
-
-Outside of coding, you’ll find me **travelling** or playing **cricket**.
+My experience includes developing production-ready mobile applications with **Firebase, REST APIs, real-time communication, maps, authentication, and modern state management**. I enjoy solving real-world problems through technology and writing clean, maintainable code.
 
 ---
 
-### 🔧 Top Skills
-- **Flutter (Primary)** – responsive UI, state management, API integration, real-time updates  
-- Dart, TypeScript, Python, C++  
-- Backend: NestJS, FastAPI  
-- Firebase, REST APIs, Server-Sent Events  
-- Tools: VS Code, Git  
+## 🌐 Portfolio
+
+**Portfolio:** https://ak0586.github.io/Portfolio/
+
+**LinkedIn:** https://www.linkedin.com/in/ankit59
 
 ---
 
-### 🚀 Favourite Project
-**BhuMitra** – A Flutter-based Land Area Measurement App that digitizes and accelerates real-world land measurement workflows
+## 🚀 Favourite Projects
+
+### 📍 BhuMitra – GPS Land Measure
+
+A Flutter-based land area measurement app that helps users measure land accurately using GPS and interactive maps. It includes Google Maps, geospatial calculations, PDF reports, offline support, and multiple area units.
+
+📱 **Google Play:** https://play.google.com/store/apps/details?id=app.ankit.bhumitra
 
 ---
 
-### 🔗 Social
-- **LinkedIn**: https://www.linkedin.com/in/ankit59  
+### 🔒 PhoneGuard – Lost Phone Finder
+
+A Flutter-based mobile security app that helps users protect and recover their Android devices. It includes remote SMS commands, intruder selfie detection, live location tracking, SIM change alerts, device security tools, and cloud integration.
+
+📱 **Google Play:** https://play.google.com/store/apps/details?id=com.kyvronix.phoneguard
 
 ---
 
-### 🎯 Hobbies
-- Cricket  
-- Travelling  
+## 💻 Tech Stack
+
+### Mobile Development
+
+* Flutter
+* Dart
+
+### Backend
+
+* FastAPI
+* NestJS
+* Python
+* TypeScript
+
+### Database & Cloud
+
+* Firebase
+* Firestore
+* AWS
+
+### APIs & Real-Time
+
+* REST APIs
+* Socket.IO
+* Server-Sent Events (SSE)
+
+### Maps & Location
+
+* Google Maps
+* GPS
+* Turf.js
+
+### Languages
+
+* Dart
+* Python
+* JavaScript
+* TypeScript
+* C++
+* C
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+* Android Studio
+* Postman
+
+---
+
+## 📚 Research Interests
+
+I have also worked on **Mathematical Information Retrieval (MathIR)**, where I explored topics such as:
+
+* Mathematical expression retrieval
+* LaTeX and MathML processing
+* Symbol-aware parsing
+* Custom embedding techniques
+* Clustering algorithms
+* Information retrieval
+
+This research has strengthened my understanding of algorithms, data processing, and scalable system design.
+
+---
+
+## 🎯 What I Enjoy Building
+
+* Flutter Applications
+* Real-Time Systems
+* Backend APIs
+* AI-powered Applications
+* Geospatial Applications
+* Clean UI/UX
+* Performance Optimization
+
+---
+
+## 🌱 Currently Learning
+
+* Flutter Architecture
+* Advanced Backend Development
+* AI Integration in Mobile Apps
+* System Design
+* Scalable Software Engineering
+
+---
+
+## ⚡ Fun Fact
+
+When I'm not coding, you'll probably find me travelling, exploring new places, or playing cricket.
