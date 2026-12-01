@@ -1,8 +1,8 @@
 # Hi there, I'm Ankit 👋
 
-### Flutter-Focused Software Engineer
+### Software Engineer
 
-I'm a software developer passionate about building **high-performance, scalable mobile applications** using **Flutter**. I enjoy creating clean, responsive user interfaces and integrating them with robust backend services built using **FastAPI** and **NestJS**.
+I'm a software Engineer passionate about building **high-performance, scalable mobile applications** using **Flutter** and **FastAPI/NestJs**. I enjoy creating clean, responsive user interfaces and integrating them with robust backend services built using **FastAPI** and **NestJS**.
 
 My experience includes developing production-ready mobile applications with **Firebase, REST APIs, real-time communication, maps, authentication, and modern state management**. I enjoy solving real-world problems through technology and writing clean, maintainable code.
 
