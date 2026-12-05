@@ -26,7 +26,7 @@ A Flutter-based land area measurement app that helps users measure land accurate
 
 ---
 
-### 🔒 PhoneGuard – Lost Phone Finder
+### 🔒 Phoneguard – Find My Device
 
 A Flutter-based mobile security app that helps users protect and recover their Android devices. It includes remote SMS commands, intruder selfie detection, live location tracking, SIM change alerts, device security tools, and cloud integration.
 
@@ -53,6 +53,8 @@ A Flutter-based mobile security app that helps users protect and recover their A
 * Firebase
 * Firestore
 * AWS
+* Postgres
+* SQLite
 
 ### APIs & Real-Time
 
